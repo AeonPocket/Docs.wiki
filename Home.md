@@ -5,8 +5,7 @@ AEON Pocket is an online wallet that securely and anonymously allows you to mana
 The wallet is divided into 2 Repositories.
 
 1. Web Wallet
-2. rpc 
-
+2. RPC Server
 
 
 
